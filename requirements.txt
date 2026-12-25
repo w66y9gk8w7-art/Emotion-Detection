@@ -1,0 +1,6 @@
+streamlit>=1.40
+tensorflow>=2.22,<2.23
+opencv-python-headless>=4.10,<5
+numpy
+pandas
+pillow
